@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin • Community Notice Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Admin Console</h1>
+  <a class="btn" href="index.html">← Back to Board</a>
+</header>
+
+<main class="admin">
+  <section class="auth card">
+    <h2>Sign in</h2>
+    <p>Enter 4-digit PIN (default <code>1234</code>). Change it below after login.</p>
+    <input id="pinInput" type="password" inputmode="numeric" maxlength="6" placeholder="PIN">
+    <button class="btn" id="loginBtn">Login</button>
+    <p id="authMsg" class="muted"></p>
+  </section>
+
+  <section id="adminPanels" class="hidden">
+    <div class="grid-2">
+      <div class="card">
+        <h3>New / Edit Post</h3>
+        <form id="postForm">
+          <label>Section
+            <select name="section" required>
+              <option value="announcements">Announcements</option>
+              <option value="events">Events</option>
+              <option value="market">Buy/Sell/Rent</option>
+              <option value="contacts">Contacts</option>
+            </select>
+          </label>
+          <label>Type (market only)
+            <select name="marketType">
+              <option value="">—</option>
+              <option value="sell">Sell</option>
+              <option value="buy">Buy</option>
+              <option value="rent">Rent</option>
+            </select>
+          </label>
+          <label>Title <input name="title" required></label>
+          <label>Body / Details <textarea name="body" rows="3"></textarea></label>
+          <div class="grid-3">
+            <label>Date <input name="date" type="date"></label>
+            <label>Time <input name="time" type="time"></label>
+            <label>Location <input name="location"></label>
+          </div>
+          <div class="grid-2">
+            <label>Price (market) <input name="price" placeholder="₹…"></label>
+            <label>Contact <input name="contact" placeholder="Name / phone"></label>
+          </div>
+          <label>Image URL <input name="image" placeholder="https://… or assets/sample-image.png"></label>
+          <label class="checkbox">
+            <input type="checkbox" name="pinned"> Pin to top (announcements)
+          </label>
+          <input type="hidden" name="id" value="">
+          <div class="row">
+            <button class="btn" type="submit">Save Post</button>
+            <button class="btn outline" type="button" id="resetForm">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>All Items</h3>
+        <input id="adminSearch" type="search" placeholder="Filter by title/details">
+        <div id="adminList" class="list"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Backup & Settings</h3>
+      <div class="grid-3">
+        <button class="btn" id="exportBtn">Export JSON</button>
+        <label class="file">
+          <input type="file" id="importFile" accept="application/json"> Import JSON
+        </label>
+        <div>
+          <label>Site Name <input id="siteNameInput"></label>
+          <label>Admin PIN <input id="pinChange" type="password" placeholder="New PIN"></label>
+          <button class="btn" id="saveMeta">Save Settings</button>
+        </div>
+      </div>
+      <p class="muted">Tip: Host these static files on GitHub Pages, Netlify, or any shared hosting. Data persists in the visitor's browser (localStorage). To share a common dataset, export JSON and place it at <code>data/seed.json</code> for distribution.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <small>Admin • Community Notice Board</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

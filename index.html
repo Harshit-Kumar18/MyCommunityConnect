@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Community Notice Board</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/sample-image.png">
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="siteName">Community Notice Board</h1>
+    <div class="header-actions">
+      <input id="searchInput" type="search" placeholder="Search announcements, events & posts" aria-label="Search">
+      <a class="btn" href="admin.html" title="Admin / Post Updates">Admin</a>
+    </div>
+  </header>
+
+  <main>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" aria-selected="true" aria-controls="tab-announcements" id="tabBtn-announcements">Announcements</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-events" id="tabBtn-events">Events</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-market" id="tabBtn-market">Buy/Sell/Rent</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-contacts" id="tabBtn-contacts">Contacts</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-about" id="tabBtn-about">About</button>
+    </nav>
+
+    <section id="tab-announcements" role="tabpanel" aria-labelledby="tabBtn-announcements" class="tab-panel active"></section>
+    <section id="tab-events" role="tabpanel" aria-labelledby="tabBtn-events" class="tab-panel"></section>
+    <section id="tab-market" role="tabpanel" aria-labelledby="tabBtn-market" class="tab-panel"></section>
+    <section id="tab-contacts" role="tabpanel" aria-labelledby="tabBtn-contacts" class="tab-panel"></section>
+    <section id="tab-about" role="tabpanel" aria-labelledby="tabBtn-about" class="tab-panel">
+      <div class="card">
+        <h2>About this Board</h2>
+        <p>This is a simple, low-maintenance community notice board. Admins can post announcements, events and marketplace items. Data is stored locally in your browser; you can export/import backup from the Admin page for portability or hosting as static files.</p>
+        <p>Built for quick access, clarity and accessibility.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> <span id="siteNameFoot"></span> • <span id="lastUpdated"></span></small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

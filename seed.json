@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "siteName": "Green Meadows Community Board",
+    "adminPin": "1234",
+    "lastUpdated": ""
+  },
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Water Tank Cleaning \u2013 Monday",
+      "body": "Supply will be off 10:00\u201313:00 for cleaning. Please store water beforehand.",
+      "date": "2025-08-16",
+      "author": "Society Office",
+      "image": "assets/sample-image.png",
+      "pinned": true
+    },
+    {
+      "id": "a2",
+      "title": "Gym Maintenance",
+      "body": "Treadmills serviced on Saturday morning. Gym opens after 12:00.",
+      "date": "2025-08-18",
+      "author": "Facilities Team",
+      "image": "",
+      "pinned": false
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": "Janmashtami Cultural Evening",
+      "date": "2025-08-22",
+      "time": "18:30",
+      "location": "Clubhouse Lawn",
+      "details": "Dance, music, and prasad distribution. Families welcome.",
+      "contact": "Seema (98765 43210)",
+      "image": "assets/sample-image.png"
+    }
+  ],
+  "market": [
+    {
+      "id": "m1",
+      "type": "sell",
+      "title": "Study Table in Good Condition",
+      "price": "\u20b91500",
+      "details": "Solid wood, 4ft. Pickup only.",
+      "contact": "Rohit (98xxxxxx21)",
+      "image": "assets/sample-image.png",
+      "postedOn": "2025-08-14"
+    },
+    {
+      "id": "m2",
+      "type": "rent",
+      "title": "1BHK Available \u2013 Block C",
+      "price": "\u20b910,000/mo",
+      "details": "Semi-furnished, available from next month.",
+      "contact": "Neha (99xxxxxx87)",
+      "image": "",
+      "postedOn": "2025-08-20"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c1",
+      "name": "Security Gate",
+      "phone": "0123-456789",
+      "notes": "24/7 helpline"
+    },
+    {
+      "id": "c2",
+      "name": "Society Office",
+      "phone": "0123-000111",
+      "notes": "Mon\u2013Sat 10:00\u201317:00"
+    },
+    {
+      "id": "c3",
+      "name": "Electrician \u2013 Manoj",
+      "phone": "98xxxxxx45",
+      "notes": "On-call support"
+    }
+  ]
+}

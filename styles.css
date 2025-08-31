@@ -1,0 +1,32 @@
+:root{
+  --bg:#0b1020; --card:#111836; --muted:#aab4d6; --text:#eaf0ff; --accent:#5eead4; --line:#233055;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:linear-gradient(180deg,rgba(11,16,32,.95),rgba(11,16,32,.80) 70%,transparent)}
+h1,h2,h3{margin:.2rem 0 0.6rem 0}
+.header-actions{display:flex;gap:.5rem;align-items:center}
+input[type="search"], input, textarea, select{background:#0f1731;border:1px solid var(--line);color:var(--text);padding:.6rem .8rem;border-radius:.8rem;width:100%}
+.btn{background:var(--accent);color:#052018;border:none;padding:.6rem 1rem;border-radius:.8rem;text-decoration:none;font-weight:600;cursor:pointer;display:inline-block}
+.btn.outline{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+main{padding:1rem}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.tabs button{background:#11204a;border:1px solid var(--line);color:var(--text);padding:.6rem 1rem;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{outline:2px solid var(--accent)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.row{display:flex;gap:.6rem;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);padding:1rem;border-radius:1rem;box-shadow:0 10px 30px rgba(0,0,0,.25);margin-bottom:1rem}
+.card img{width:100%;height:auto;border-radius:.6rem;border:1px solid var(--line)}
+.list .item{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed var(--line);padding:.5rem 0}
+.list .item .title{font-weight:600}
+.badge{padding:.15rem .5rem;border-radius:.5rem;border:1px solid var(--line);background:#0f1731}
+.muted{color:var(--muted)}
+.checkbox{display:flex;align-items:center;gap:.5rem;margin-top:.2rem}
+.file{display:flex;align-items:center;gap:.5rem}
+footer{border-top:1px solid var(--line);padding:1rem;text-align:center;color:var(--muted)}
+.hidden{display:none}
+@media (max-width:900px){.grid-2{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}}
